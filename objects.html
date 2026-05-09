@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <p>finding largest number</p>
+        <p id="result"></p>
+        <script>
+            function findMax(){
+                var max=0;
+                for(var i=0;i<arguments.length;i++){
+                    if (arguments[i]>max){
+                        max=arguments[i];
+                    }
+                }
+                return max;
+
+            }
+            document.getElementById("result").innerHTML=findMax(30,40,50,60);
+        </script>
+    </body>
+</html>
